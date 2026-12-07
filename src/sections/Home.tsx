@@ -83,7 +83,7 @@ export function Home({ onNavigate }: HomeProps) {
             <div className="mt-7 pt-5 border-t border-[#202438]/10 dark:border-white/10 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-2 text-xs sm:text-sm text-[#575D72] dark:text-[#A9B0C9]">
               <span className="inline-flex items-center gap-1.5 font-medium text-[#202438] dark:text-[#E8EAF6]">
                 <MapPin className="w-4 h-4 text-[#6558F5] dark:text-[#9A90FF]" aria-hidden="true" />
-                <span>Based in Um Al Quwain, UAE</span>
+                <span>Based in Umm Al Quwain, UAE</span>
               </span>
               <span aria-hidden="true">·</span>
               <span>Valid UAE Residency Visa &amp; Driving Licence</span>

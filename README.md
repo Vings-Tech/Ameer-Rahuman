@@ -267,7 +267,7 @@ For Vercel:
 
 Business Development & Sales Executive
 
-📍 Um Al Quwain, UAE
+📍 Umm Al Quwain, UAE
 
 📧 [ameerrahuman8191@gmail.com](mailto\:ameerrahuman8191@gmail.com)
 
