@@ -60,7 +60,7 @@ export const PORTFOLIO_PROFILE = {
     { label: 'Digital Management', accent: 'coral' as const },
     { label: 'Customer Engagement', accent: 'blue' as const },
   ],
-  locationSummary: 'Al Quwain, UAE',
+  locationSummary: 'Um Um Al Quwain, UAE',
 };
 
 export const ABOUT_DATA = {
@@ -79,7 +79,7 @@ export const ABOUT_DATA = {
   qualifications: [
     {
       label: 'Current Location',
-      value: 'Al Quwain, UAE',
+      value: 'Um Al Quwain, UAE',
     },
     {
       label: 'Visa Status',
@@ -172,5 +172,5 @@ export const CONTACT_DATA = {
   whatsappHref: 'https://wa.me/971567858080',
   email: 'ameerrahuman8191@gmail.com',
   emailHref: 'mailto:ameerrahuman8191@gmail.com',
-  location: 'Al Quwain, UAE',
+  location: 'Um Al Quwain, UAE',
 };
